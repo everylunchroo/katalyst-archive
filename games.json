@@ -1,0 +1,851 @@
+[
+  {
+    "name": "() Gakuran",
+    "slug": "Gakuran",
+    "file": "gakuran.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      76165410142500,
+      128736949265057,
+      138540092211155
+    ],
+    "universeIds": [
+      9199655655
+    ]
+  },
+  {
+    "name": "[MOBILE] Your Bizarre Adventure",
+    "slug": "MOBILE_Your_Bizarre_Adventure",
+    "file": "mobile-your-bizarre-adventure.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      2809202155,
+      4643697430,
+      5290796989,
+      5290908008,
+      5818059480,
+      5818061503,
+      12807820316,
+      12807832128
+    ],
+    "universeIds": [
+      1016936714
+    ]
+  },
+  {
+    "name": "1981",
+    "slug": "Game1981",
+    "file": "1981.lua",
+    "maxLocks": 4,
+    "placeIds": [
+      10265440494,
+      72137289529544
+    ],
+    "universeIds": []
+  },
+  {
+    "name": "ABA",
+    "slug": "ABA",
+    "file": "aba.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      1458767429,
+      2008032602,
+      3780918737,
+      5240600335,
+      5411459567,
+      14597298866
+    ],
+    "universeIds": [
+      578392296
+    ]
+  },
+  {
+    "name": "An Average Campaign [Alpha v0.5.2]",
+    "slug": "An_Average_Campaign_Alpha_v0_5_2",
+    "file": "an-average-campaign-alpha-v0-5-2.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      80734098185936,
+      111541409663838,
+      111943251737481,
+      129221808399442
+    ],
+    "universeIds": [
+      7359962123
+    ]
+  },
+  {
+    "name": "Anime Dice",
+    "slug": "Anime_Dice",
+    "file": "anime-dice.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      113290951185459
+    ],
+    "universeIds": [
+      10708913337
+    ]
+  },
+  {
+    "name": "Anime Zero [RE-RUNS]",
+    "slug": "Anime_Zero_RE_RUNS",
+    "file": "anime-zero-re-runs.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      75234352859575,
+      96023089630459,
+      97017097101354,
+      109151342576374,
+      113369844309540,
+      114574503491412,
+      126462205679010,
+      128853426265988,
+      132303256922720,
+      139663016529990
+    ],
+    "universeIds": [
+      10512942223
+    ]
+  },
+  {
+    "name": "Asura",
+    "slug": "Asura",
+    "file": "asura.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      13358463560,
+      14486353847,
+      15664627784,
+      117294424977618,
+      120572150304003,
+      138305788155102
+    ],
+    "universeIds": [
+      4652005960
+    ]
+  },
+  {
+    "name": "Attack on Titan Revolution",
+    "slug": "Attack_on_Titan_Revolution",
+    "file": "attack-on-titan-revolution.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      13379208636,
+      13379349730,
+      13904207646,
+      14012874501,
+      14638336319,
+      14916516914,
+      14932214603,
+      15030367419,
+      15220308770,
+      15374465998,
+      15824912319,
+      17688739434,
+      112374853034490,
+      126678335159530
+    ],
+    "universeIds": [
+      4658598196
+    ]
+  },
+  {
+    "name": "Beyond Nen",
+    "slug": "Beyond_Nen",
+    "file": "beyond-nen.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      6016716328,
+      7005753990,
+      9451104557,
+      9484492325,
+      10958232317,
+      13864209831,
+      15130508163,
+      17003530886,
+      74767246064721,
+      77244271732649,
+      78073853031462,
+      84471464564231,
+      86991121097984,
+      91386853670890,
+      92047435191451,
+      92742253895919,
+      96127042759796,
+      99388499587789,
+      102319792688611,
+      103998171025949,
+      105638469971133,
+      113623351751174,
+      123343333878430,
+      125055808970188,
+      125380695993213,
+      128763370767026,
+      130747839419725,
+      133204612069550
+    ],
+    "universeIds": [
+      2174306620
+    ]
+  },
+  {
+    "name": "Blade Ball",
+    "slug": "BladeBall",
+    "file": "blade-ball.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      13772394625
+    ],
+    "universeIds": []
+  },
+  {
+    "name": "Blair",
+    "slug": "Blair",
+    "file": "blair.lua",
+    "maxLocks": 6,
+    "placeIds": [
+      6137321701
+    ],
+    "universeIds": []
+  },
+  {
+    "name": "Blox Fruits",
+    "slug": "Blox_Fruits",
+    "file": "blox-fruits.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      2753915549,
+      4442272183,
+      7449423635,
+      73902483975735,
+      76401440271920,
+      79091703265657,
+      85211729168715,
+      92968389658553,
+      95165932064349,
+      100117331123089,
+      101151419317285,
+      113741252407134,
+      114279672983750,
+      117896981438898,
+      122478697296975
+    ],
+    "universeIds": [
+      994732206
+    ]
+  },
+  {
+    "name": "Booga Booga [Christmas! ]",
+    "slug": "Booga_Booga_Christmas",
+    "file": "booga-booga-christmas.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      11729688377,
+      11879754496,
+      85016391652478
+    ],
+    "universeIds": [
+      4154513353
+    ]
+  },
+  {
+    "name": "bridger: WESTERN (CLERIC)",
+    "slug": "bridger_WESTERN_CLERIC",
+    "file": "bridger-western-cleric.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      81190550534825,
+      86238784972904,
+      99449877692519,
+      133950099874787
+    ],
+    "universeIds": [
+      8524572339
+    ]
+  },
+  {
+    "name": "ChessBlox",
+    "slug": "ChessBlox",
+    "file": "chessblox.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      10778230069
+    ],
+    "universeIds": []
+  },
+  {
+    "name": "Clover Retribution",
+    "slug": "Clover_Retribution",
+    "file": "clover-retribution.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      10912405603,
+      10967500804,
+      14121383919,
+      14491941196,
+      14839995292,
+      14891672511,
+      14982280667,
+      15076215032,
+      140627118796712
+    ],
+    "universeIds": [
+      3936365689
+    ]
+  },
+  {
+    "name": "Clover RPG",
+    "slug": "Clover_RPG",
+    "file": "clover-rpg.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      8248164019,
+      8248288152,
+      9247666505,
+      11276332447,
+      14478097120,
+      14654830984,
+      14678335530,
+      16349555270,
+      18759448712,
+      18835144526,
+      138089475686493
+    ],
+    "universeIds": [
+      3164482049
+    ]
+  },
+  {
+    "name": "Devil Hunter",
+    "slug": "Devil_Hunter",
+    "file": "devil-hunter.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      71408935242594,
+      102677702893416,
+      103696955081915,
+      131079272918660,
+      136364146980997
+    ],
+    "universeIds": [
+      7440311707
+    ]
+  },
+  {
+    "name": "Dokkd",
+    "slug": "Dokkd",
+    "file": "dokkd.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      14704917953,
+      14884437860,
+      15844899702,
+      15860050311,
+      100389869281483,
+      124891055138771
+    ],
+    "universeIds": [
+      5069428090
+    ]
+  },
+  {
+    "name": "Fishing Master",
+    "slug": "Fishing_Master",
+    "file": "fishing-master.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      99925503388128
+    ],
+    "universeIds": [
+      10039889230
+    ]
+  },
+  {
+    "name": "Flee the Facility",
+    "slug": "FleeTheFacility",
+    "file": "flee-the-facility.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      893973440
+    ],
+    "universeIds": []
+  },
+  {
+    "name": "Formula Apex",
+    "slug": "FormulaApex",
+    "file": "formula-apex.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      2153167977
+    ],
+    "universeIds": []
+  },
+  {
+    "name": "Four Blues",
+    "slug": "Four_Blues",
+    "file": "four-blues.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      17288077662,
+      18602137041,
+      18627914929,
+      76400760272764,
+      76482785716821,
+      83067163157794,
+      108528724189792,
+      125192754205086,
+      128612234074064,
+      137251664038570
+    ],
+    "universeIds": [
+      5914507672
+    ]
+  },
+  {
+    "name": "Grow a Garden",
+    "slug": "GrowAGarden",
+    "file": "grow-a-garden.lua",
+    "maxLocks": 6,
+    "placeIds": [
+      97598239454123,
+      77085202503540
+    ],
+    "universeIds": []
+  },
+  {
+    "name": "Highschool Hoops",
+    "slug": "Highschool_Hoops",
+    "file": "highschool-hoops.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      13876564679,
+      15154982126,
+      15382324794,
+      15578303852,
+      15578311687,
+      15578312964,
+      15696461788,
+      16103134541,
+      16358854759,
+      16359095279,
+      88598732755849,
+      93723150434821,
+      102225997413152,
+      102391665331296,
+      106392612245670,
+      111066872909480,
+      114218986527823,
+      116736894031194,
+      125280416939135,
+      128929114139837,
+      135828525981205,
+      137118201824600,
+      139852098126571
+    ],
+    "universeIds": [
+      4810910714
+    ]
+  },
+  {
+    "name": "Huss Valley [TEAMS]",
+    "slug": "Huss_Valley_TEAMS",
+    "file": "huss-valley-teams.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      107535308163741
+    ],
+    "universeIds": [
+      10764627709
+    ]
+  },
+  {
+    "name": "Katalyst Universal",
+    "slug": "Universal_Fallback",
+    "file": "katalyst-universal.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      4483381587
+    ],
+    "universeIds": []
+  },
+  {
+    "name": "KEN",
+    "slug": "KEN",
+    "file": "ken.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      100096058035179
+    ],
+    "universeIds": [
+      9364182299
+    ]
+  },
+  {
+    "name": "Mashle Academy",
+    "slug": "Mashle_Academy",
+    "file": "mashle-academy.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      13901460084,
+      14292711063,
+      14295315692,
+      14295467484,
+      15229966460,
+      15798401969,
+      15798408271,
+      17891993558,
+      71209911057704,
+      81421926634736,
+      85562945528898,
+      89604486795609,
+      113090998730446,
+      114175727519330,
+      128177973701056,
+      140729701161214
+    ],
+    "universeIds": [
+      4818959878
+    ]
+  },
+  {
+    "name": "Murder Mystery 2",
+    "slug": "MurderMystery2",
+    "file": "murder-mystery-2.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      142823291,
+      66654135
+    ],
+    "universeIds": []
+  },
+  {
+    "name": "Peroxide [Halloween]",
+    "slug": "Peroxide_Halloween",
+    "file": "peroxide-halloween.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      9096881148,
+      10550161545,
+      10628057996,
+      10920370472,
+      11041522464,
+      11315827187,
+      11380869242,
+      12638892116,
+      12651368507,
+      12923815923,
+      13166171309,
+      13220936219,
+      13346964290,
+      13674379505,
+      13907585878,
+      13956711915,
+      14558695990,
+      14699907228,
+      14836478753,
+      14931312256,
+      15359596625,
+      15637225131,
+      15666262222,
+      15666264337,
+      15737508387,
+      15942076097,
+      16794949594,
+      16810673495,
+      89347730753603,
+      90744058417066,
+      117433127412628,
+      124948797051379,
+      133675180152847
+    ],
+    "universeIds": [
+      3419284255
+    ]
+  },
+  {
+    "name": "Pilgrammed: Early Sunset / Ex Machina",
+    "slug": "Pilgrammed_Early_Sunset_Ex_Machi",
+    "file": "pilgrammed-early-sunset-ex-machina.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      6735572261,
+      12457014868
+    ],
+    "universeIds": [
+      2548183080
+    ]
+  },
+  {
+    "name": "Practical Basketball",
+    "slug": "Practical_Basketball",
+    "file": "practical-basketball.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      78438427735992,
+      79672855812610,
+      80681221431821,
+      85576197307056,
+      104645279125178,
+      106120159518740,
+      113883239895081,
+      115491614485922,
+      115776365257536,
+      118669925076970,
+      119587547774646,
+      133311125103681,
+      137269396533485,
+      137939444694121,
+      138505112166361
+    ],
+    "universeIds": [
+      7529591378
+    ]
+  },
+  {
+    "name": "Project Slayers 2",
+    "slug": "Project_Slayers_2",
+    "file": "project-slayers-2.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      16205713724,
+      17047024836,
+      75556147183481,
+      109676363279588,
+      136406881576517
+    ],
+    "universeIds": [
+      5595353122
+    ]
+  },
+  {
+    "name": "RH2 The Journey (BETA)",
+    "slug": "RH2_The_Journey_BETA",
+    "file": "rh2-the-journey-beta.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      6549794549,
+      6585022145,
+      6678600773,
+      7090253826,
+      7235817949,
+      7272419380,
+      8026790371,
+      8414944230,
+      13272886093,
+      14269621394,
+      15297128281,
+      15621337559,
+      15800168290,
+      16019919629,
+      16847021474,
+      18109260770,
+      18186630514,
+      79512326962668,
+      102102071342364,
+      117271466883482,
+      120385948079542
+    ],
+    "universeIds": [
+      2459091562
+    ]
+  },
+  {
+    "name": "RIVALS",
+    "slug": "RIVALS",
+    "file": "rivals.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      17625359962,
+      18126510175,
+      71874690745115,
+      117398147513099,
+      129604661913557,
+      133215910299950
+    ],
+    "universeIds": [
+      6035872082
+    ]
+  },
+  {
+    "name": "Rogue Lineage",
+    "slug": "Rogue_Lineage",
+    "file": "rogue-lineage.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      3541961102,
+      3541987450,
+      4597639767,
+      5208655184,
+      5583699265,
+      12687102410
+    ],
+    "universeIds": [
+      1087859240
+    ]
+  },
+  {
+    "name": "Ryujin",
+    "slug": "Ryujin",
+    "file": "ryujin.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      18852831741,
+      90396046237359,
+      94198423505227,
+      104368713763076,
+      117305039183091,
+      140576252219916
+    ],
+    "universeIds": [
+      6385532960
+    ]
+  },
+  {
+    "name": "Sequence Basketball (BETA)",
+    "slug": "Sequence_Basketball_BETA",
+    "file": "sequence-basketball-beta.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      87107494646817,
+      103130817606660,
+      113472793826776,
+      116047689628641
+    ],
+    "universeIds": [
+      10476380360
+    ]
+  },
+  {
+    "name": "STAND OUT",
+    "slug": "STAND_OUT",
+    "file": "stand-out.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      8172250815,
+      128828638194450,
+      86426915612639,
+      93924770587089,
+      125390404694952,
+      129579684779198,
+      130066193263686
+    ],
+    "universeIds": [
+      8172250815
+    ]
+  },
+  {
+    "name": "Steal An Egg",
+    "slug": "Steal_An_Egg",
+    "file": "steal-an-egg.lua",
+    "maxLocks": 5,
+    "placeIds": [
+      107778070777162,
+      133470009013038
+    ],
+    "universeIds": [
+      10563114921
+    ]
+  },
+  {
+    "name": "The Strongest Battlegrounds",
+    "slug": "The_Strongest_Battlegrounds",
+    "file": "the-strongest-battlegrounds.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      10449761463,
+      12360882630,
+      130818724007978,
+      131048399685555
+    ],
+    "universeIds": [
+      3808081382
+    ]
+  },
+  {
+    "name": "The Veil",
+    "slug": "The_Veil",
+    "file": "the-veil.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      125503525638054
+    ],
+    "universeIds": [
+      7970033072
+    ]
+  },
+  {
+    "name": "Throw a Coin",
+    "slug": "Throw_a_Coin",
+    "file": "throw-a-coin.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      72042130041700,
+      81335362752013,
+      100875131717601,
+      115681808123944
+    ],
+    "universeIds": [
+      10131390815
+    ]
+  },
+  {
+    "name": "Violence District",
+    "slug": "ViolenceDistrict",
+    "file": "violence-district.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      93978595733734,
+      9245727061
+    ],
+    "universeIds": []
+  },
+  {
+    "name": "VV: ULTIMATUM",
+    "slug": "VV_ULTIMATUM",
+    "file": "vv-ultimatum.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      6270290407,
+      9854445386,
+      9861495985,
+      10626511620,
+      10627960269,
+      11127942816,
+      11131834995,
+      11780443293,
+      12337012844,
+      13229243486,
+      14218523102,
+      14219489601,
+      14321102147,
+      14711269481,
+      15079707729,
+      15645525857,
+      16914874220,
+      17083682617,
+      18416507779,
+      18972283841,
+      95787471190312,
+      102123868363969,
+      121345602945775,
+      132224751888154
+    ],
+    "universeIds": [
+      2309918273
+    ]
+  },
+  {
+    "name": "Wanted: DAWN",
+    "slug": "Wanted_DAWN",
+    "file": "wanted-dawn.lua",
+    "maxLocks": 7,
+    "placeIds": [
+      93455975632041,
+      139929784258000
+    ],
+    "universeIds": [
+      9800727273
+    ]
+  }
+]
